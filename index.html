@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROYECTO NUEVO</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #f4f7fb;
+      background: radial-gradient(circle at top, #193451 0%, #0b1422 48%, #060a12 100%);
+    }
+    main {
+      width: min(100%, 680px);
+      padding: 56px 32px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 24px;
+      background: rgba(12, 24, 40, .82);
+      box-shadow: 0 24px 80px rgba(0,0,0,.38);
+    }
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(2.3rem, 8vw, 4.4rem);
+      letter-spacing: .08em;
+    }
+    p {
+      margin: 0 auto 34px;
+      max-width: 480px;
+      color: #c4d1df;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    .whatsapp {
+      display: inline-block;
+      padding: 16px 26px;
+      border-radius: 999px;
+      background: #20c866;
+      color: #062414;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .whatsapp:hover {
+      background: #39df7d;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>PROYECTO NUEVO</h1>
+    <p>Bienvenido. Para obtener más información o realizar una consulta, comunicate con nosotros por WhatsApp.</p>
+    <a class="whatsapp"
+       href="https://wa.me/5493794614948?text=Hola%2C%20quiero%20consultar%20por%20el%20proyecto%20nuevo"
+       target="_blank" rel="noopener noreferrer">
+      VENTAS POR WHATSAPP
+    </a>
+  </main>
+</body>
+</html>
